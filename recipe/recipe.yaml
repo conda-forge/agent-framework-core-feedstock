@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.12.1"
+  version: "1.15.0"
   python_min: "3.10"
 
 package:
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/agent-framework-core/agent_framework_core-${{ version }}.tar.gz
-  sha256: 98131b69870253083c007d5d06a329ea85095db0865f07fc55c10466aa736cf5
+  sha256: b6e0f1f0c3f59eec0f1cdd594e3892471a4471593ce48c413f01e2c7bd9d77be
 
 build:
   noarch: python
